@@ -17,12 +17,13 @@ Create with Tiled your map. Normally you need 2 layers:
 `map=<ShortName>.ini`
 ### 3. Create the file <ShortName>.ini
 * Write in the file:
-`[<ShortName>]
+```[<ShortName>]
 name=<Your Map Name> 
 author=<YourName>
 width=<140>
 height=<140>
-file=<ShortName>map.ini`
+file=<ShortName>map.ini
+```
 Explanations:
 * **name** = Name of the map. You can use spaces and numbers in you want.
 * **author** = Your Name. You can use spaces and numbers in you want. In 0.2e it will not be displayed.
@@ -31,11 +32,13 @@ Explanations:
 * **file** = Informations about the details of the map.
 
 ### 4. Create the file <ShortName>map.ini
-`[Ground]
-layer=2
-format=ground_`
-* layer = How many layer, do you use?. Normally its 2. Only Numbers.
-* format = What is the start of your file
+```[Ground]   
+layer=2   
+format=ground_
+```
+Explanations:
+* **layer** = How many layer, do you use?. Normally its 2. Only Numbers.
+* **format** = What is the start of your file
 
 ### 5. Add your map
 * Select in Tiled > File > Export as > 
